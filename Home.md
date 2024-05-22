@@ -15,3 +15,5 @@
 [Install Jellyfin in an LXC Container with Hardware Acceleration](https://github.com/weyne85/Proxmox-Docs/wiki/Install-Jellyfin-in-an-LXC-Container-with-Hardware-Acceleration)
 
 [Install Docker on Proxmox](https://github.com/weyne85/Proxmox-Docs/wiki/Install-Docker-on-Proxmox)
+
+[Install KASM](https://github.com/weyne85/Proxmox-Docs/wiki/Install-KASM)
